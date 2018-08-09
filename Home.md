@@ -29,7 +29,7 @@ This Wiki is broken up into sections based on the topics covered in the workshop
 * [Neopixels: Set up and testing](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Neopixels-Set-up-and-Test)
 * [Neopixels: Using Loops](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Neopixels-Using-Loops)
 * [Basic Input](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Basic-Input-and-Control)
-* [DHT11 Digital Sensor](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Basic-Input-and-Control)
+* [DHT11 Digital Sensor](https://github.com/AidanTek/creativeprogrammingarduino/wiki/DHT11-Digital-Sensor)
 
 
 
