@@ -20,12 +20,17 @@ pixels.setPixelColor(7, pixels.Color(100,100,100)); // This command presets one 
 ```
 
 Much less efficient right? But what just happened??
-I often say, remember for() as asking the program to "do this *for()* this many times", but the argument really says "repeat this code until *this argument* returns true*.
-The above example including for() is quite typical, there are three arguments included, a number to start with aka the *initialiser*, a *condition* and then an *increment* to the initialiser. The for() will loop until the test is succesful. Look at for() from the example above:
+
+I often say remember for() as asking the program to "do this *for()* this many times", but the argument really says "repeat this code until *this argument* returns true*.
+
+The above example usage of for() is quite typical, there are three arguments included, a number to start with a.k.a. the *initialiser*, a *condition* and then an *increment* to the initialiser. The for() will loop until the test is successful (true). Take another look at for() from the example above:
 
 * **int i = 0;** create a new "int" called i and start at 0 **the initialiser**
 * **i < numpixels;** is i less than *numpixels* variable? true/false **the test or condition**
 * **i++** shorthand way to write add 1 to i (the code is run first) **the increment** - after this takes place the condition is tested again.
+
+![Arduino For](https://startingelectronics.org/software/arduino/learn-to-program-course/07-for-loop/for-loop-parts.png) "Arduino For Loop"
+*Image from startingelectronics.org*
 
 A couple of things to remember, but well worth learning as for() is extremely useful for all kinds of things!
 
