@@ -29,7 +29,7 @@ The above example usage of for() is quite typical, there are three arguments inc
 * **i < numpixels;** is i less than *numpixels* variable? true/false **the test or condition**
 * **i++** shorthand way to write add 1 to i (the code is run first) **the increment** - after this takes place the condition is tested again.
 
-![Arduino For](https://startingelectronics.org/software/arduino/learn-to-program-course/07-for-loop/for-loop-parts.png) "Arduino For Loop"
+![Arduino For](https://startingelectronics.org/software/arduino/learn-to-program-course/07-for-loop/for-loop-parts.png) 
 *Image from startingelectronics.org*
 
 A couple of things to remember, but well worth learning as for() is extremely useful for all kinds of things!
