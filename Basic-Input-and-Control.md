@@ -2,6 +2,8 @@ Now you have an understanding of how to make the Neopixels do things, lets take 
 
 ### Button
 
+![arduino_button](https://electricnoodlebox.files.wordpress.com/2018/08/neopixels_arduino_button_bb.png)
+
 ```cpp
 /* Basic Push Button Example
  *  
@@ -115,6 +117,8 @@ void loop() {
 ```
 
 ### Potentiometer
+
+![Arduino_Potentiometer](https://electricnoodlebox.files.wordpress.com/2018/08/neopixels_arduino_pot_bb.png)
 
 ```cpp
 /* Potentiometer Example
