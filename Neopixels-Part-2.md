@@ -120,7 +120,7 @@ What happens if you move pixels.show() and delay(delaytime) to lines after the }
 
 ### Loop the loop!
 
-What happens if we place a for() loop within a for() loop? Let's find out - open a new sketch in the IDE and copy the following code in (or open the neopixel_looptheloop example):
+What happens if we place a for() loop within a for() loop? Let's find out! - Open a new sketch in the IDE and copy the following code in (or open the neopixel_looptheloop example):
 
 ```cpp
 /* Neopixel (WS2812) Loop Example
@@ -174,3 +174,14 @@ void loop() {
   }
 }
 ```
+
+Upload the code to the Arduino and check out the results!
+
+So now you have learned some powerful tools which you can go on to conquer the world with, it is time to experiment! If you need some inspiration, why not try the following challenges:
+
+* Light up each led in order with a colour, then light up each led in reverse order with another!
+* Fade in and out one colour, then fade in and out with another colour
+* Make the Neopixels fade in and out, make the duration of each fade faster than the last
+* Fade/Blend from one colour to another - this is a bit harder! See if you can figure it out
+
+Most importantly - have fun. Remember that Neopixels can be purchased for making projects in a number of forms - you can get flexible panels, waterproof strips, individual 5mm packages like standard LEDs, sewable boards and more!
