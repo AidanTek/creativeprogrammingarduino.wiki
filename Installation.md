@@ -12,4 +12,4 @@ Before proceeding, you will need to install the following items on your computer
 
 You can download the repository to get all the example sketches.
 	
-That's everything! Now move on to [Getting Started]
+That's everything! Now move on to [Getting Started](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Getting-Started)
