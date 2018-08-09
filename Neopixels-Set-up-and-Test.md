@@ -14,7 +14,7 @@ The Arduino can provide power to devices from some of its pins - but it is only 
 
 I recommend that you use the breadboard and connect the Arduino power connections to the outer rows - this will make your 5V and GND rails easily accessible to any devices that require it.
 
-![neo connection](https://electricnoodlebox.files.wordpress.com/2018/08/neopixeluno_bb.png  "neo uno connection")
+![neo connection](https://electricnoodlebox.files.wordpress.com/2018/08/neopixels_arduino_bb.png  "neo uno connection")
 
 That's it, now we are ready to code!
 
