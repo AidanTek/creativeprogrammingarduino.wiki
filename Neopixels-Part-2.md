@@ -240,13 +240,14 @@ void loop() {
 }
 ```
 
-Upload the code to the Arduino and check out the results. Try to read through the code to see how the for() loop has been exploited to achieve the fade. Try tweaking some of the values to achieve different effects.
+Upload the code to the Arduino and check out the results. Try to read through the code to see how the for() loop has been exploited to achieve the fade. Try tweaking some of the values to achieve different brightnesses and different fade effects.
 
 So now you have learned some powerful tools which you can go on to conquer the world with, it is time to experiment! If you need some inspiration, why not try the following challenges:
 
 * Light up each led in order with a colour, then light up each led in reverse order with another!
 * Fade in and out one colour, then fade in and out with another colour
-* Make the Neopixels fade in and out, make the duration of each fade faster than the last
+* Make the Neopixels fade in and out, make the duration of each fade a little faster than the last
+* Make the Neopixels fade in and out, each fade cycle gets a little brighter
 * Fade/Blend from one colour to another - this is a bit harder! See if you can figure it out
 * Make a moving and repeating pattern of LEDs with two or more colours
 
