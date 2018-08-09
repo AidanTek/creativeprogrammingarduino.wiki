@@ -1,0 +1,15 @@
+### Installation:
+
+Before proceeding, you will need to install the following items on your computer:
+
+* The Arduino IDE - please follow the instructions for your operating system by following this link [Install Arduino](https://www.arduino.cc/en/Main/Software)
+	* Once you have the IDE installed open it for the first time as this will initialise project and library directories on your harddrive. These will probably appear in your home Documents directory
+* With the IDE open we need to install some additional libraries (these are chunks of code written by someone to simplify a task so you don't need to hardcode everything! Navigate to the **Sketch** drop down menu and then to **Include Library** and choose **Manage Libraries...** at the top of this list. A new window will pop up, search and install the following libraries from the list:
+	* Adafruit Neopixel
+	* Adafruit Unified Sensor
+	* DHT11 Sensor Library (by Adafruit)
+* Once you have installed the libraries, close the popup window and close all open Arduino windows for now.
+
+You can download the repository to get all the example sketches.
+	
+That's everything! Now move on to [Getting Started]
