@@ -24,10 +24,12 @@ I have avoided putting print commands in the code examples for the most part to 
 
 This Wiki is broken up into sections based on the topics covered in the workshop. You can navigate to these sections by following the links below.
 
-* [Installation](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Installation) - do this first
+* [Installation](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Installation) - start here
 * [Getting Started with Arduino](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Getting-Started)
 * [Neopixels: Set up and testing](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Neopixels-Set-up-and-Test)
 * [Neopixels: Using Loops](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Neopixels-Using-Loops)
+* [Basic Input](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Basic-Input-and-Control)
+* [DHT11 Digital Sensor](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Basic-Input-and-Control)
 
 
 
