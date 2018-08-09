@@ -15,11 +15,11 @@ I have avoided putting print commands in the code examples for the most part to 
 * A computer to work on
 * An [Arduino Uno](https://www.rapidonline.com/arduino-uno-a000066-board-r3-73-4440) (most models will also work but you might need to do some more work and research beyond the scope of this document)
 * A printer style USB Cable
-* A [small breadboard](https://www.rapidonline.com/rapid-tp-039-solderless-breadboard-transparent-400-points-34-0671)
-* A [pack of breadboard jumper wires](https://www.rapidonline.com/rapid-jw-003-breadboard-jumper-wires-bundle-of-75-34-0673)
+* A small [breadboard](https://www.rapidonline.com/rapid-tp-039-solderless-breadboard-transparent-400-points-34-0671)
+* A pack of [breadboard jumper wires](https://www.rapidonline.com/rapid-jw-003-breadboard-jumper-wires-bundle-of-75-34-0673)
 * A couple of connected [WS2812 / Neopixel](https://www.rapidonline.com/adafruit-2867-neopixel-addressable-led-stick-8-x-5050-rgbw-warm-white-3000k-73-5278) LEDs, 8 is a good number.
-* A [breadboard friendly button](https://www.rapidonline.com/zip-switch-mini-push-button-t602-1-pole-on-off-24v-dc-50ma-5mm-50-1054)
-* A [breadboard friendly 10k potentiometer](https://www.rapidonline.com/taiwan-alpha-rv16af-10k-lin-16mm-metal-case-pcb-potentiometer-65-0715)
+* A breadboard friendly [button](https://www.rapidonline.com/zip-switch-mini-push-button-t602-1-pole-on-off-24v-dc-50ma-5mm-50-1054)
+* A breadboard friendly [10k potentiometer](https://www.rapidonline.com/taiwan-alpha-rv16af-10k-lin-16mm-metal-case-pcb-potentiometer-65-0715)
 * A [DHT11](https://www.amazon.co.uk/HALJIA-Digital-Temperature-Humidity-Arduino/dp/B06Y99X3NS/ref=sr_1_3?ie=UTF8&qid=1533302660&sr=8-3&keywords=DHT11) Sensor
 
 This Wiki is broken up into sections based on the topics covered in the workshop. You can navigate to these sections by following the links below.
