@@ -13,7 +13,7 @@ I have avoided putting print commands in the code examples for the most part to 
 (Links are provided as examples)
 
 * A computer to work on
-* An [Arduino Uno](https://www.rapidonline.com/arduino-uno-a000066-board-r3-73-4440) (most other Arduino models/clones will also work but in order to make it happen you might need to do some more work and research beyond the scope of this document)
+* An [Arduino Uno](https://www.rapidonline.com/arduino-uno-a000066-board-r3-73-4440) (most other Arduino models/clones will also work but in order to make it happen you might need to do some more work and research beyond the scope of this wiki)
 * A printer style USB Cable
 * A small [breadboard](https://www.rapidonline.com/rapid-tp-039-solderless-breadboard-transparent-400-points-34-0671)
 * A pack of [breadboard jumper wires](https://www.rapidonline.com/rapid-jw-003-breadboard-jumper-wires-bundle-of-75-34-0673)
