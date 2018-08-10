@@ -108,3 +108,28 @@ That's all we need for now, it's time to look at something more interesting! You
 
 ### Further Information
 
+#### Functions
+
+The commands we used in Blink are called functions, digitalWrite() and delay(). You can spot a function as it will always have a pair of round brackets that follow the name. Sometimes *arguments* are required in order for the function to work. A function can be thought of as a tiny software machine that takes some kind of input and processes it into an output, you will encounter them a lot! setup() and loop() are also functions and you can even define your own so you can call complex sequences of commands with a single line like myfunction().
+
+#### Parenthesis / Encapsulation
+
+Encapsulation is very important in Arduino, it tells the IDE where something starts and ends like the arguments for a function. You often need to associate a set of commands with something, and this is defined with curly brackets: { and }. In the Blink example, we can see this in use with setup() and loop():
+
+```cpp
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(1000);                       // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);                       // wait for a second
+}
+```
+You can see how curly brackets define which commands are contained within loop(). You can have multiple layers of containers as we will soon see, it can easily get confusing and unclosed or misplaced brackets are a very common error to make that can break your program or lead to odd behaviour! Remember that every opened set of brackets needs to be closed. There is a handy feature built in to the IDE - if you place the cursor by any opening or closing set of brackets, the editor will highlight which opposite set it thinks should be associated.
+
+### Completing commands with semicolon ;
+
+Pretty much every function and command needs to be finished with a ; as you can spot in the Blink sketch - this tells Arduino to **do it!**, forgetting ; is a common mistake and can sometimes lead to confusing errors! 
+
+### Final note on errors
+
+The Arduino IDE is very good at reporting errors! When code refuses to upload, there is usually a good reason why! Read the red error prompt and it should give you a good indication of what it thinks the problem is, and why it thinks it is a problem. As an extra hint, if you don't understand what the error is or can't spot the problem on the line the editor is highlighting, check the line above! The problem can often be that you forgot to use ; or you forgot to close a set of brackets, so the editor is linking the lower correct line to the incorrect one above.
