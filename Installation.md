@@ -13,6 +13,11 @@ Before proceeding, you will need to install the following items on your computer
 	* Adafruit Neopixel
 	* Adafruit Unified Sensor
 	* DHT11 Sensor Library (by Adafruit)
+
+![library_manager](https://electricnoodlebox.files.wordpress.com/2018/08/librarymanager.png)
+
+*The library manager window looks like this, click on a library to reveal the install button*
+
 * Once you have installed the libraries, close the popup window and close all open Arduino windows for now.
 
 You can download the repository to get all the example sketches.
