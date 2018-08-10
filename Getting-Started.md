@@ -19,6 +19,12 @@ Now we will load an example program on to the Arduino
 ![blink](https://electricnoodlebox.files.wordpress.com/2018/08/blink.png)
 
 * Let's go ahead an load the sketch onto the Arduino Uno, do this by clicking the big arrow button at the top left of the window ![uploadarrow](https://electricnoodlebox.files.wordpress.com/2018/08/uploadarrow.png)
+* You should see a brief progress bar in the IDE and some LED activity on the Arduino Uno as the sketch uploads
+* Once the upload is complete, take a look at the Arduino - there is a built in LED that you can program which is connected to digital pin 13, this should now be blinking on and off at a regular interval. Success!
+
+### Modify Blink
+
+
 
 
 
