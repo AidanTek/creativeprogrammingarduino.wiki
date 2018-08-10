@@ -49,3 +49,62 @@ There are two commands in loop(), digitalWrite() and delay().
 Try changing the numbers in delay() now to change the interval the light is turned on and off - once you have made the changes upload the sketch ![uploadarrow](https://electricnoodlebox.files.wordpress.com/2018/08/uploadarrow.png) and observe the changes on the hardware.
 
 
+Now try to add some more steps to the code so the LED behaviour is more complicated, you can do this by simply copying and pasting some extra lines of digitalWrite() and delay() like so:
+
+```cpp
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH); 
+  delay(200);                       
+  digitalWrite(LED_BUILTIN, LOW);   
+  delay(200);        
+  digitalWrite(LED_BUILTIN, HIGH); 
+  delay(200);                       
+  digitalWrite(LED_BUILTIN, LOW);   
+  delay(2000);               
+}
+```
+
+Arduino will execute the commands in your sketch one at a time sequentially, and will work from the top of the sketch to the bottom. When the bottom of void loop() is reached, Arduino will jump back to the first command in the loop() and repeat. 
+
+### Variables
+
+Before we move on, we should go over one more thing: Variables. Variables are stored numbers and other bits of data that can be used throughout your sketch. They are defined by you as the programmer, given a unique name so you can refer to them and have all kinds of powerful uses as we will explore in the other tutorials. 
+
+It is worth mentioning that there are a number of different kinds of variable, which will define what kind of data is contained (e.g. how big a number). For now we are just going to use one type, the **int**. Copy the following code into a new Sketch (create a new sketch from the **File** menu):
+
+```cpp
+/*
+  Blink
+
+  Modified blink with variables included
+  
+*/
+
+// Variables added below:
+int ledontime = 2000; 
+int ledofftime = 1000;
+
+// the setup function runs once when you press reset or power the board
+void setup() {
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+// the loop function runs over and over again forever
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(ledontime);                       // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
+  delay(ledofftime);                       // wait for a second
+}
+```
+
+Try uploading the code to the Arduino to see what happens - you can see that the behaviour is the same. Have a look at the sketch. Above setup(), see how two variables are created called "ledontime" and "ledofftime", they are both loaded with an initial value as well. In void loop(), delay() has been changed to contain the name of the variable in the brackets - this is like a pointer telling delay() to use whatever value that variable contains.
+
+It may be hard to see the point of this at first, but imagine that you needed to repeat the delay() command 100 times, and you had typed the value 1000 into all of them, then you find that actually the value needed to be 200. You would have to modify 100 lines of code to fix this issue, whereas using a variable means that you only have to modify one! This is just one basic example, variables have many more uses as the value they contain can also be *modified* over time.
+
+That's all we need for now, it's time to look at something more interesting! You can move on to [Neopixels Setup and Testing](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Neopixels-Set-up-and-Test) next. I have also provided some further information below which you can optionally choose to read.
+
+
+### Further Information
+
