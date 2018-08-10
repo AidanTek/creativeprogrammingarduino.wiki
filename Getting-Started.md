@@ -16,7 +16,7 @@ Now we will load an example program on to the Arduino
 
 * Navigate to the **File** and hover over **Examples**. In **01.Basics** you will find a sketch called **Blink**, select it and it should load in a new window (my sketch may look a little different to yours but it is the same thing!):
 
-![blink](https://electricnoodlebox.files.wordpress.com/2018/08/blink.png)
+![blink](https://electricnoodlebox.files.wordpress.com/2018/08/blink1.png)
 
 * Let's go ahead an load the sketch onto the Arduino Uno, do this by clicking the big arrow button at the top left of the window ![uploadarrow](https://electricnoodlebox.files.wordpress.com/2018/08/uploadarrow.png)
 * You should see a brief progress bar in the IDE and some LED activity on the Arduino Uno as the sketch uploads
