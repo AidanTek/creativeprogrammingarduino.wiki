@@ -103,7 +103,7 @@ Try uploading the code to the Arduino to see what happens - you can see that the
 
 It may be hard to see the point of this at first, but imagine that you needed to repeat the delay() command 100 times, and you had typed the value 1000 into all of them, then you find that actually the value needed to be 200. You would have to modify 100 lines of code to fix this issue, whereas using a variable means that you only have to modify one! This is just one basic example, variables have many more uses as the value they contain can also be *modified* over time.
 
-That's all we need for now, it's time to look at something more interesting! You can move on to [Neopixels Setup and Testing](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Neopixels-Set-up-and-Test) next. I have also provided some further information below which you can optionally choose to read.
+That's all we need for now, it's time to look at something more interesting! You can move on to [Neopixels Setup and Testing](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Neopixels-Setup-and-Test) next. I have also provided some further information below which you can optionally choose to read.
 
 
 ### Further Information
