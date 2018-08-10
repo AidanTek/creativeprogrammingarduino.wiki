@@ -1,1 +1,24 @@
-...Blink
+Now that installation is complete, we can check everything is working as expected by loading a program onto the Arduino.
+
+The Arduino is a self-contained computer with a small amount of memory included onboard, part of this memory is used to store the program. This means that once you have loaded a program onto the Arduino, you no longer need your computer to be connected in order for the Arduino to run the code as it is retained in memory.
+
+A program created for Arduino is called a "Sketch" and is written in a language closely related to C++. Don't let this put you off because the Arduino language contains plenty of simplifications, shortcuts and generally human readable commands!
+
+Let's get started by doing the initiation that everyone starting Arduino must go through, Blink!
+
+* Open the Arduino IDE software
+* Connect the Arduino Uno hardware to your computer with the USB cable - you should see some lights come on as the USB will provide power
+* We need to tell the Arduino IDE what kind of hardware it is working with (there is a big family to choose from!) and also how it is connected to the computer
+  * Click on the **Tools** drop down menu and hover the mouse pointer over **Board:**. From this menu, make sure Arduino/Genuino Uno is selected
+  * Click on the **Tools** drop down menu again and now hover over the **Port** menu. There should be a USB option highlighted that shows a connection to the Arduino, make sure it is selected.
+
+Now we will load an example program on to the Arduino
+
+* Navigate to the **File** and hover over **Examples**. In **01.Basics** you will find a sketch called **Blink**, select it and it should load in a new window (my sketch may look a little different to yours but it is the same thing!):
+
+![blink](https://electricnoodlebox.files.wordpress.com/2018/08/blink.png)
+
+* Let's go ahead an load the sketch onto the Arduino Uno, do this by clicking the big arrow button at the top left of the window ![uploadarrow](https://electricnoodlebox.files.wordpress.com/2018/08/uploadarrow.png)
+
+
+
