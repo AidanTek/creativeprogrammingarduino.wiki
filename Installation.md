@@ -20,6 +20,6 @@ Before proceeding, you will need to install the following items on your computer
 
 * Once you have installed the libraries, close the popup window and close all open Arduino windows for now.
 
-You can download the repository to get all the example sketches.
+You can [download the repository](https://github.com/AidanTek/creativeprogrammingarduino/archive/master.zip) to get all the example sketches.
 	
 That's everything! Now move on to [Getting Started](https://github.com/AidanTek/creativeprogrammingarduino/wiki/Getting-Started)
