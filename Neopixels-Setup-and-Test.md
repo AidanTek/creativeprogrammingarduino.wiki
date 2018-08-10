@@ -2,7 +2,7 @@
 
 WS2812 are awesome little digital chips that have 3 LEDs built in to a small package. They can be chained together in large numbers and controlled very simply from a microcontroller like an Arduino. Adafruit provide WS2812 in a number of prepared packages such as flexible strips, circular PCBs and matrixes - they call their product line Neopixels and provide the Neopixel library that we will be using.
 
-[Click Here to see an awesome Neopixel Demo](http://www.youtube.com/watch?v=2FXs1arWMrE)
+[Click Here to see a great Neopixel Demo](http://www.youtube.com/watch?v=2FXs1arWMrE) by YouTuber Megalomaniacat
 
 ### Connecting the Neopixels
 
