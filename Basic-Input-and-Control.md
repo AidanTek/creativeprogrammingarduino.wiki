@@ -1,5 +1,7 @@
 Now you have an understanding of how to make the Neopixels do things, lets take a look at how we can manipulate them with physical controls. All of the following can be achieved without solder by using breadboard and jumper wires. In this section, we are going to use two very common parts which are used for all kinds of interfaces - buttons and knobs. We will also take a look at using the Arduino's Serial interface - this is a simple digital method of communicating data between devices, and it is connected to the USB port so we can use it to send data from the Arduino to the computer.
 
+---
+
 ### Button
 
 The most simple form of hardware input to any computer is a button (at least of any that I can think of!). It is a classical component in computer and mechanical systems that of course exists still today. The device itself is simply two separate conductive contacts, and then another piece of conductive material that will connect them when the button is pressed (usually mounted on a spring so it releases automatically). That is to say you have a circuit that is manually connected or disconnected.
@@ -152,7 +154,16 @@ void loop() {
   }
 }
 ```
+You should be fairly comfortable with most of this code by now, but a new command is included which is fundamentally important in computing, the *"if"*. if() is used to make things happen in a program only if the contents of the accompanying argument turn out to be true. In the sketch we ask if the button is being pressed with the command:
 
+```cpp
+if(buttonval == 0) {
+  // do something
+}
+```
+The command translates as if the variable "buttonval" is equal to 0, then do this next section of code. Notice the use of { } brackets, the code we want to activate on button press needs to be associated and isolated with the if() command - make sense? Take a minute to read over the code again and take in what you have done.
+
+---
 
 ### Potentiometer
 
@@ -267,7 +278,7 @@ void loop() {
 ### Further thoughts on this section:
 
 * If you understand how a button works mechanically and electronically then you will see that it is very easy to be creative and create your own from scratch - you could create a switch that is activated by a closing door, or something that activates when a person sits on a chair cushion. Conductive paint and fabric also can be used to make buttons and switches without too much effort.
-* = vs == - what the heck? = is actually very different to ==. It can be easy to mix up their use, and this can lead to some odd error messages! A single = sign actually means *replace* the left side with the right side, whereas two equals == means test if the left and right objects are equal:
+* "=" vs "==", what the heck? = is actually very different to ==. It can be easy to mix up their use, and this can lead to some odd error messages! A single = sign actually means *replace* the left side with the right side, whereas two equals == means test if the left and right objects are equal:
 ```cpp
 // Replace "buttonval" with the state of a digital pin:
 buttonval = digitalRead(buttonPin);
