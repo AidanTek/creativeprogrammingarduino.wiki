@@ -14,7 +14,7 @@ The Arduino can provide power to devices from some of its pins - but it is only 
 * Connect Neopixel **-V** / **GND** to **GND** on the Arduino
 * Connect Neopixel **Data In** to **Digital Pin 2** on the Arduino
 
-I recommend that you use the breadboard and connect the Arduino power connections to the outer rows - this will make your 5V and GND rails easily accessible to any devices that require it.
+I recommend that you use the breadboard and connect the Arduino power connections to the outer rows - this will make your 5V and GND rails easily accessible to any devices that require it. **Be careful that you do not connect 5V to GND at any point, this is a recipe for disaster!**
 
 ![neo connection](https://electricnoodlebox.files.wordpress.com/2018/08/neopixels_arduino_bb.png  "neo uno connection")
 
