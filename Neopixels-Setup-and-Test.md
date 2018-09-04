@@ -82,7 +82,7 @@ Upload the code to the Arduino to see the results. If everything is working as e
 ```cpp
 pixels.setPixelColor(n, pixels.Color(R, G, B));
 ```
-This command presets a single WS2812 with a new colour setting (or off) where n is the Neopixel in the chain (counted numerically from 0) and R,G,B are the brightness levels of the 3 colours. Brightness goes from 0 (off) to 255 maximum. This command alone only presets the LEDs, it doesn't actually make a change that we can see. In order to do that we need:
+This command presets a single WS2812 with a new colour setting (or off) where n is the Neopixel in the chain (counted numerically from 0) and R,G,B are the brightness levels of the 3 colours. Brightness goes from 0 (off) to 255 (brightest). This command alone only presets the LEDs, it doesn't actually make a change that we can see. In order to do that we need to follow with:
 
 ```cpp
 pixels.show();
