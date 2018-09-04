@@ -57,28 +57,31 @@ Open the Serial Monitor by clicking the large magnifying glass in the top right 
 
 You should see a stream of 1's in the window that opens. When you press the button down the 1's become 0's. This is because the default state of digital pin 4 is "high" or "1" and pressing the button pulls it "low" to "0".
 
-Take a look over the code. When you want to use a digital pin as an input you have to tell Arduino, this is done with the pinMode() command. The argument INPUT speaks for itself, the _PULLUP is an optional addition which guarantees that the normal state of the pin is "high", if you don't do this then you will need to do it with additional hardware instead, so doing it in code is easier! If you are interested, [there is more detailed information about this here](https://www.arduino.cc/en/Tutorial/DigitalPins)
+Take a look over the code now. When you want to use a digital pin for an input of some kind you need to tell Arduino that this is the case. This is achieved with the pinMode() command. The argument INPUT speaks for itself, the _PULLUP is an optional addition which guarantees that the normal state of the pin is "high", if you don't do this then you will need to do it with additional hardware instead, so doing it in code is easier! [There is more detailed information about this here](https://www.arduino.cc/en/Tutorial/DigitalPins).
 
 ```cpp
 pinMode(buttonPin, INPUT_PULLUP);
 ```
-To check the state of the button we use the digitalRead() command. This can be achieved in a number of ways, but here we immediately write the current state of the pin into the variable *buttonval*. buttonval is a boolean variable - it only ever has a state of 1 or 0, perfect for reading from a button:
+To check the state of the button we use the digitalRead() command. This can be achieved in a number of ways, but here we immediately write the current state of the digital pin into the variable *buttonval*. buttonval is a *boolean* variable - it only ever has a state of 1 or 0, perfect for reading from a button!:
 
 ```cpp
 buttonval = digitalRead(buttonPin);
 ```
 
-Finally, we can then print the value stored in buttonval to the Serial Monitor. In order to do this, we first had to activate Serial communication in void setup() with the Serial.begin() command. This command needs an argument included which is called the baud rate, for now you can think of this as the transfer speed and 9600 is a common rate to use:
+Finally, we can then print the value stored in buttonval to the Serial Monitor. In order to do this, we first had to activate Serial communication in void setup() with the Serial.begin() command. This command needs an argument included which is called the baud rate, for now you can think of this as the transfer speed, 9600 is a common rate to use. Note that the Serial Monitor needs to also be set to the same baud rate to work correctly:
 
 ```cpp
 Serial.begin(9600);
 ```
-Now we can send data back to the computer as the Arduino serial interface is connected to the USB port. This is achieved with the Serial.println() command:
+Now we can send data back to the computer as the Arduino serial interface is connected to the USB port. This is achieved with the Serial.print() and Serial.println() commands. print() will print contents directly, and println() will print the contents and then move to a new line:
 
 ```cpp
-Serial.println("hello!");
+Serial.print("This is a message ");
+Serial.println("from the Arduino!");
 ```
-Take a minute to read over the code again to take in these commands.
+Take a minute to read over the code again to take in these new commands.
+
+Now let's do something more interesting with the button, the following sketch will trigger the Neopixels to start a sequence. Type or copy the code below into the Arduino IDE, or open the neopixel_triggeronpress sketch from the repository. Once you have entered the code, upload it to the Arduino and observe the results when you press the button:
 
 ```cpp
 /* Neopixel (WS2812) Fade on Trigger Example
@@ -149,6 +152,7 @@ void loop() {
   }
 }
 ```
+
 
 ### Potentiometer
 
@@ -263,3 +267,13 @@ void loop() {
 ### Further thoughts on this section:
 
 * If you understand how a button works mechanically and electronically then you will see that it is very easy to be creative and create your own from scratch - you could create a switch that is activated by a closing door, or something that activates when a person sits on a chair cushion. Conductive paint and fabric also can be used to make buttons and switches without too much effort.
+* = vs == - what the heck? = is actually very different to ==. It can be easy to mix up their use, and this can lead to some odd error messages! A single = sign actually means *replace* the left side with the right side, whereas two equals == means test if the left and right objects are equal:
+```cpp
+// Replace "buttonval" with the state of a digital pin:
+buttonval = digitalRead(buttonPin);
+
+// test if "buttonval" is the same as a value:
+if(buttonval == 0) {
+  // do something...
+}
+```
