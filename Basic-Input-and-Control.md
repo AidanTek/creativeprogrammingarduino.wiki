@@ -278,7 +278,7 @@ void loop() {
 ### Further thoughts on this section:
 
 * If you understand how a button works mechanically and electronically then you will see that it is very easy to be creative and create your own from scratch - you could create a switch that is activated by a closing door, or something that activates when a person sits on a chair cushion. Conductive paint and fabric also can be used to make buttons and switches without too much effort.
-* "=" vs "==", what the heck? = is actually very different to ==. It can be easy to mix up their use, and this can lead to some odd error messages! A single = sign actually means *replace* the left side with the right side, whereas two equals == means test if the left and right objects are equal:
+* "=" vs "==", what the heck?! "=" is actually very different to "==". It can be easy to mix up their use, and this can lead to some odd error messages! A single = sign actually means *replace* the left side with the right side, whereas two equals == means test if the left and right objects are equal:
 ```cpp
 // Replace "buttonval" with the state of a digital pin:
 buttonval = digitalRead(buttonPin);
