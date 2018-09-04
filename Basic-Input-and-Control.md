@@ -53,7 +53,7 @@ void loop() {
 ```
 This sketch is very simple, it constantly reads the state of digital pin 4 and reports it in something called the *Serial Monitor*. Digital pin 4 can have one of two input states, which are technically high or low voltage, we can think of this as *on* or *off*, *true* or *false* - or we can describe it the same way as a computer does with a *1* or *0* - all of these things are the same!
 
-Open the Serial Monitor by clicking the large magnifying glass in the top right hand corner of the screen ![Serial_Monitor] (https://electricnoodlebox.files.wordpress.com/2018/09/serialmonitor_icon.png)
+Open the Serial Monitor by clicking the large magnifying glass in the top right hand corner of the screen ![serial_monitor](https://electricnoodlebox.files.wordpress.com/2018/09/serialmonitor_icon.png)
 
 ```cpp
 /* Neopixel (WS2812) Fade on Trigger Example
