@@ -100,7 +100,7 @@ This for() function is built like so: make a new variable "i", check if "i" is l
 
 Remember what "numleds" is for? We use it to tell Arduino how many LEDs are in total are in the chain. That way if we have 1000 LEDs, we only have to change the value of "numleds" to light them all up in the same way!
 
-Something interesting happens next, the variable "i" is also utilised within the loop itself:
+Something interesting happens next, the variable "i" is also utilised as an operator in the loop itself:
 
 ```cpp
 pixels.setPixelColor(i, pixels.Color(100,100,100));
