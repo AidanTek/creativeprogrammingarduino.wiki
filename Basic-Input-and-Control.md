@@ -1,8 +1,14 @@
-Now you have an understanding of how to make the Neopixels do things, lets take a look at how we can manipulate them with physical controls. All of the following can be achieved without solder by using breadboard and jumper wires. In this section, we are going to use two very common parts which are used for all kinds of interfaces - buttons and knobs. We will also take a look at using the Arduino's Serial port - this is a simple digital method of transferring data between devices, and it is connected to the USB port so we can use it to send data from the Arduino to the computer.
+Now you have an understanding of how to make the Neopixels do things, lets take a look at how we can manipulate them with physical controls. All of the following can be achieved without solder by using breadboard and jumper wires. In this section, we are going to use two very common parts which are used for all kinds of interfaces - buttons and knobs. We will also take a look at using the Arduino's Serial interface - this is a simple digital method of communicating data between devices, and it is connected to the USB port so we can use it to send data from the Arduino to the computer.
 
 ### Button
 
+The most simple form of hardware input to any computer is a button (at least of any that I can think of!). It is a classical component in computer and mechanical systems that of course exists still today. The device itself is simply two separate conductive contacts, and then another piece of conductive material that will connect them when the button is pressed (usually mounted on a spring so it releases automatically). That is to say you have a circuit that is manually connected or disconnected.
+
+The following code is a very basic example demonstrating how to get an input from a button. First, assemble the new part of the circuit as shown in the diagram. The kind of button shown should be oriented so that it comfortably fits across the groove in the middle of the breadboard. Two wires are required to connect back to the Arduino, one will connect one of the button contacts to ground or GND, the other needs to connect to a free digital pin on the Arduino. I chose digital pin 4 in this example:
+
 ![arduino_button](https://electricnoodlebox.files.wordpress.com/2018/08/neopixels_arduino_button_bb.png)
+
+Let's jump straight in and test this input circuit with a simple program. Either type or copy the code below into the Arduino IDE or you can open the basic_button example from the repository. Upload the sketch to the Arduino when you are ready:
 
 ```cpp
 /* Basic Push Button Example
@@ -45,6 +51,9 @@ void loop() {
   delay(100); // slow things down so the serial monitor isn't flooded!
 }
 ```
+This sketch is very simple, it constantly reads the state of digital pin 4 and reports it in something called the *Serial Monitor*. Digital pin 4 can have one of two input states, which are technically high or low voltage, we can think of this as *on* or *off*, *true* or *false* - or we can describe it the same way as a computer does with a *1* or *0* - all of these things are the same!
+
+Open the Serial Monitor by clicking the large magnifying glass in the top right hand corner of the screen ![Serial_Monitor] (https://electricnoodlebox.files.wordpress.com/2018/09/serialmonitor_icon.png)
 
 ```cpp
 /* Neopixel (WS2812) Fade on Trigger Example
@@ -223,3 +232,9 @@ void loop() {
   delay(delaytime);
 }
 ```
+
+---
+
+### Further thoughts on this section:
+
+* If you understand how a button works mechanically and electronically then you will see that it is very easy to be creative and create your own from scratch - you could create a switch that is activated by a closing door, or something that activates when a person sits on a chair cushion. Conductive paint and fabric also can be used to make buttons and switches without too much effort.
