@@ -38,7 +38,7 @@ A couple of things to remember, but well worth learning as for() is extremely us
 
 ### Using Loops to Control Neopixels:
 
-Lets take a look at some of the other Neopixel sketches provided in this repository. Open a new window in Arduino and copy the following code in (or open the neopixel_basicloopexample sketch):
+Let's take a look at some of the other Neopixel sketches provided in this repository. Open a new window in Arduino and copy the following code in (or open the neopixel_basicloopexample sketch):
 
 ```cpp
 /* Neopixel (WS2812) Loop Example
