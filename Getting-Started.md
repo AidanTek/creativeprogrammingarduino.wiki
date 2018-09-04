@@ -2,7 +2,7 @@ Now that installation is complete, we can check everything is working as expecte
 
 The Arduino is a self-contained computer with a small amount of memory included onboard, part of this memory is used to store the program. This means that once you have loaded a program onto the Arduino, you no longer need your computer to be connected in order for the Arduino to run the code as it is retained in memory.
 
-A program created for Arduino is called a "Sketch" and is written in a language closely related to C++. Don't let this put you off because the Arduino language contains plenty of simplifications, shortcuts and generally human readable commands!
+A program created for Arduino is called a "Sketch" and is written in a language closely related to C++. Don't let this put you off because the Arduino language contains plenty of simplifications, shortcuts and human readable commands!
 
 Let's get started by doing the initiation that everyone starting Arduino must go through, Blink!
 
