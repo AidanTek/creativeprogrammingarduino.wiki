@@ -53,7 +53,32 @@ void loop() {
 ```
 This sketch is very simple, it constantly reads the state of digital pin 4 and reports it in something called the *Serial Monitor*. Digital pin 4 can have one of two input states, which are technically high or low voltage, we can think of this as *on* or *off*, *true* or *false* - or we can describe it the same way as a computer does with a *1* or *0* - all of these things are the same!
 
-Open the Serial Monitor by clicking the large magnifying glass in the top right hand corner of the screen ![serial_monitor](https://electricnoodlebox.files.wordpress.com/2018/09/serialmonitor_icon.png)
+Open the Serial Monitor by clicking the large magnifying glass in the top right hand corner of the screen: ![serial_monitor](https://electricnoodlebox.files.wordpress.com/2018/09/serialmonitor_icon.png)
+
+You should see a stream of 1's in the window that opens. When you press the button down the 1's become 0's. This is because the default state of digital pin 4 is "high" or "1" and pressing the button pulls it "low" to "0".
+
+Take a look over the code. When you want to use a digital pin as an input you have to tell Arduino, this is done with the pinMode() command. The argument INPUT speaks for itself, the _PULLUP is an optional addition which guarantees that the normal state of the pin is "high", if you don't do this then you will need to do it with additional hardware instead, so doing it in code is easier! If you are interested, [there is more detailed information about this here](https://www.arduino.cc/en/Tutorial/DigitalPins)
+
+```cpp
+pinMode(buttonPin, INPUT_PULLUP);
+```
+To check the state of the button we use the digitalRead() command. This can be achieved in a number of ways, but here we immediately write the current state of the pin into the variable *buttonval*. buttonval is a boolean variable - it only ever has a state of 1 or 0, perfect for reading from a button:
+
+```cpp
+buttonval = digitalRead(buttonPin);
+```
+
+Finally, we can then print the value stored in buttonval to the Serial Monitor. In order to do this, we first had to activate Serial communication in void setup() with the Serial.begin() command. This command needs an argument included which is called the baud rate, for now you can think of this as the transfer speed and 9600 is a common rate to use:
+
+```cpp
+Serial.begin(9600);
+```
+Now we can send data back to the computer as the Arduino serial interface is connected to the USB port. This is achieved with the Serial.println() command:
+
+```cpp
+Serial.println("hello!");
+```
+Take a minute to read over the code again to take in these commands.
 
 ```cpp
 /* Neopixel (WS2812) Fade on Trigger Example
