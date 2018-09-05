@@ -1,12 +1,12 @@
-Now you have an understanding of how to make the Neopixels do things, lets take a look at how we can manipulate them with physical controls. All of the following can be achieved without solder by using breadboard and jumper wires. In this section, we are going to use two very common parts which are used for all kinds of interfaces - buttons and knobs. We will also take a look at using the Arduino's Serial interface - this is a simple digital method of communicating data between devices, and it is connected to the USB port so we can use it to send data from the Arduino to the computer.
+Now you know how to make the Neopixels do some neat things, lets take a look at how we can manipulate them with physical controls. All of the following projects can be completed without solder by using breadboard and jumper wires. In this section, we are going to try two very common parts which are used for all kinds of commercial and industrial interfaces - buttons and knobs. We will also take a look at using the Arduino's Serial interface. Serial is a simple digital method of communicating data between devices and it is connected to the Arduino's USB port so we can use it to send data from a hardware project back to the computer.
 
 ---
 
 ### Button
 
-The most simple form of hardware input to any computer is a button (at least of any that I can think of!). It is a classical component in computer and mechanical systems that of course exists still today. The device itself is simply two separate conductive contacts, and then another piece of conductive material that will connect them when the button is pressed (usually mounted on a spring so it releases automatically). That is to say you have a circuit that is manually connected or disconnected.
+The most simple form of hardware input to any computer is a button (at least that I can think of!). It is a classical component in computer and mechanical systems that of course is still in every day use. The device itself is simply two separate conductive contacts, and then another piece of conductive material that will connect them when the button is pressed (usually mounted on a spring so it releases automatically). That is to say you have a circuit that is manually connected or disconnected.
 
-The following code is a very basic example demonstrating how to get an input from a button. First, assemble the new part of the circuit as shown in the diagram. The kind of button shown should be oriented so that it comfortably fits across the groove in the middle of the breadboard. Two wires are required to connect back to the Arduino, one will connect one of the button contacts to ground or GND, the other needs to connect to a free digital pin on the Arduino. I chose digital pin 4 in this example:
+The following code demonstrates how to most easily get an input from a button, further wizardry can be applied to get better results, but worry about that later on! First, assemble the new part of the circuit as shown in the diagram. The kind of button shown should be oriented so that it comfortably fits across the groove in the middle of the breadboard. Two wires are required to connect back to the Arduino. One of these will connect one of the button contacts to ground or GND, the other needs to connect to a free digital pin on the Arduino. I chose digital pin 4 in this example:
 
 ![arduino_button](https://electricnoodlebox.files.wordpress.com/2018/08/neopixels_arduino_button_bb.png)
 
@@ -53,13 +53,13 @@ void loop() {
   delay(100); // slow things down so the serial monitor isn't flooded!
 }
 ```
-This sketch is very simple, it constantly reads the state of digital pin 4 and reports it in something called the *Serial Monitor*. Digital pin 4 can have one of two input states, which are technically high or low voltage, we can think of this as *on* or *off*, *true* or *false* - or we can describe it the same way as a computer does with a *1* or *0* - all of these things are the same!
+This sketch is fairly minimal, it constantly reads the state of digital pin 4 and reports it in something called the *Serial Monitor*. Digital pin 4 can have one of two input states, which are technically high or low voltage, we can think of this as *on* or *off*, *true* or *false* - or we can describe it the same way as a computer does with a *1* or *0* - all of these things are the same!
 
 Open the Serial Monitor by clicking the large magnifying glass in the top right hand corner of the screen: ![serial_monitor](https://electricnoodlebox.files.wordpress.com/2018/09/serialmonitor_icon.png)
 
 You should see a stream of 1's in the window that opens. When you press the button down the 1's become 0's. This is because the default state of digital pin 4 is "high" or "1" and pressing the button pulls it "low" to "0".
 
-Take a look over the code now. When you want to use a digital pin for an input of some kind you need to tell Arduino that this is the case. This is achieved with the pinMode() command. The argument INPUT speaks for itself, the _PULLUP is an optional addition which guarantees that the normal state of the pin is "high", if you don't do this then you will need to do it with additional hardware instead, so doing it in code is easier! [There is more detailed information about this here](https://www.arduino.cc/en/Tutorial/DigitalPins).
+Take a look over the code now. When you want to use a digital pin for an input of some kind you need to tell Arduino that this is the case in order for it to work. This is achieved with the pinMode() command which sets a digital pin to be an input or output. The argument INPUT speaks for itself, the _PULLUP is an optional addition which guarantees that the normal state of the pin is "high", if you don't do this then you will need to do it with additional hardware instead, so doing it in code is easier! [There is more detailed information about this here](https://www.arduino.cc/en/Tutorial/DigitalPins).
 
 ```cpp
 pinMode(buttonPin, INPUT_PULLUP);
@@ -70,7 +70,7 @@ To check the state of the button we use the digitalRead() command. This can be a
 buttonval = digitalRead(buttonPin);
 ```
 
-Finally, we can then print the value stored in buttonval to the Serial Monitor. In order to do this, we first had to activate Serial communication in void setup() with the Serial.begin() command. This command needs an argument included which is called the baud rate, for now you can think of this as the transfer speed, 9600 is a common rate to use. Note that the Serial Monitor needs to also be set to the same baud rate to work correctly:
+We can now print the updated value stored in buttonval to the Serial Monitor. In order to use serial, we first had to activate Serial communication in void setup() with the Serial.begin() command. This command needs an argument included which is called the baud rate, for now you can think of this as the transfer speed, 9600 is a common rate to use. Note that the Serial Monitor needs to also be set to the same baud rate to work correctly:
 
 ```cpp
 Serial.begin(9600);
@@ -154,14 +154,14 @@ void loop() {
   }
 }
 ```
-You should be fairly comfortable with most of this code by now, but a new command is included which is fundamentally important in computing, the *"if"*. if() is used to make things happen in a program only if the contents of the accompanying argument turn out to be true. In the sketch we ask if the button is being pressed with the command:
+You should be fairly comfortable with most of this code by now, but a new command is included which is fundamentally important in computing, the *"if"*. if() is used to make things happen in a program, but only if the contents of the accompanying argument turn out to be true. In the sketch we ask if the button is being pressed with the command:
 
 ```cpp
 if(buttonval == 0) {
   // do something
 }
 ```
-The command translates as if the variable "buttonval" is equal to 0, then do this next section of code. Notice the use of { } brackets, the code we want to activate on button press needs to be associated and isolated with the if() command - make sense? Take a minute to read over the code again and take in what you have done.
+The command translates as if the variable "buttonval" is equal to 0, then do this next section of code. Notice the use of { } brackets, the code we want to activate on button press needs to be associated and isolated with the if() command, if the test argument fails then that code will be skipped and the program will move on - make sense? Take a minute to read over the code again to take in what you have done.
 
 ---
 
@@ -173,7 +173,7 @@ Add the additional parts to the breadboard as shown below. You will need a poten
 
 ![Arduino_Potentiometer](https://electricnoodlebox.files.wordpress.com/2018/08/neopixels_arduino_pot_bb.png)
 
-Check over your connections before you provide power to the Arduino.
+Check over your connections before you provide power to the Arduino. The following Sketch is a basic example that will read the state of Analog Pin 0, store it in a variable and report it to the Serial Monitor, much like the earlier button Sketch. Type or copy the code below or open the basic_potentiometer sketch from the repository. Once you have entered the code, upload the sketch to the Arduino:
 
 ```cpp
 /* Potentiometer Example
@@ -281,7 +281,7 @@ void loop() {
 
 ---
 
-### Further thoughts on this section:
+### Further notes from this section:
 
 * If you understand how a button works mechanically and electronically then you will see that it is very easy to be creative and create your own from scratch - you could create a switch that is activated by a closing door, or something that activates when a person sits on a chair cushion. Conductive paint and fabric also can be used to make buttons and switches without too much effort.
 * "=" vs "==", what the heck?! "=" is actually very different to "==". It can be easy to mix up their use, and this can lead to some odd error messages! A single = sign actually means *replace* the left side with the right side, whereas two equals == means test if the left and right objects are equal:
