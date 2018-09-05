@@ -167,7 +167,7 @@ The command translates as if the variable "buttonval" is equal to 0, then do thi
 
 ### Potentiometer
 
-Next let's take a look at another common and classic control which is the potentiometer. You might not have heard that name before, it is the proper name for a panel knob that might be used for something like a volume control on a stereo. The potentiometer is a control that allows us to dial in a precise setting. The control itself will allow you to adjust a voltage that can be measured by the Arduino, the Arduino interprets this voltage as a variable number. In this case, we need to use an *Analog* pin (n.b. analog is the American spelling of analogue!) as digital pins can only switch between one of two states.
+Next let's take a look at another common and classic control which is the potentiometer. You may not have heard that name before, it is the proper name for a panel knob that might be used for something like a volume control on a stereo. The potentiometer is a control that allows us to dial in a precise setting. The control itself will allow you to adjust a voltage that can be measured by the Arduino, and the Arduino interprets this voltage as a number that can be used in a program. In this case, we need to use an *Analog* pin (note that analog is the Americanised spelling of analogue!). Digital pins can only switch between one of two states so they won't be practical for an input which can be more complicated than simply on or off. An analog pin can *sample* a changing voltage within a set range, so that is perfect for this kind of control.
 
 Add the additional parts to the breadboard as shown below. You will need a potentiometer that can slot into the breadboard and three jumper wires. The potentiometer has three legs that need to cross three of the breadboard columns. Connect one of the outside legs of the potentiometer to GND and the opposite outer leg to 5V. The middle leg of the potentiometer is called the wiper and this is where the measurement is taken, connect this leg to the A0 pin on the Arduino:
 
@@ -214,6 +214,24 @@ void loop() {
   delay(100);
 }
 ```
+Open the Serial Monitor by pressing the magnifying glass in the corner of the IDE window: ![serial_monitor](https://electricnoodlebox.files.wordpress.com/2018/09/serialmonitor_icon.png)
+Turn the potentiometer and watch the result on the computer screen.
+
+Analog pins can only ever be inputs, so we don't need to use pinMode() as we do with a digital pin. In void loop we created a *int* variable type, this is a variable that can store a big number.
+
+```cpp
+int potval; 
+```
+
+Just as we did with the button, the next step is to store the state of the analog pin into the variable, this is achieved with the analogRead() command:
+
+```cpp
+potval = analogRead(potpin);
+```
+
+You should see in the Serial Monitor that the full range of the potentiometer turn is represented as a number between 0 and 1023, this is the maximum range of an analog pin and this corresponds to a voltage between 0V and 5V. Take a minute to read over the example sketch and take in these new commands.
+
+Now let's do something interesting with the potentiometer, the following example uses the stored value of the potentiometer to adjust the brightness of the Neopixels. Type or copy the code below, or open the neopixel_setfadepotentiometer example from the repository. Once you have the code in the IDE, upload it to the Arduino:
 
 ```cpp
 /* Neopixel (WS2812) Fade to Potentiometer Example
@@ -278,6 +296,42 @@ void loop() {
   delay(delaytime);
 }
 ```
+Once the sketch has uploaded, try adjusting the potentiometer and observe the results. In order for this sketch to work, a couple of additional variables and a new command was required. You might remember that the maximum brightness of the Neopixels is the value 255, but the potentiometer has a range of 0 to 1023 - unless we do something about this, the raw value of the potentiometer will cause incorrect behaviour with the Neopixels.
+
+A simple fix in this case would be to divide the potentiometer reading like so:
+
+```cpp
+potval = analogRead(potpin)
+ledval = potval/4 
+```
+Because 1023/4 = 255.75 (but will result in 255 in Arduino). However, you will see that in the example this conversion is handled differently, in this case we used the map() command. map() takes an input number and *scales* it to a new range, this is a little more complicated to understand, but map() is a very flexible function that can be used to manipulate numbers in a range of ways. I also made a variable called maxbrightness (preset to 150) to limit the output range, as I find greater values to be too bright! 
+
+```cpp
+ledval = map(potval, 0, 1023, 0, maxbrightness);
+---
+
+map() has 5 arguments in total that are ordered like this: 1) the input number to scale 2) the low *input* range 3) the high *input* range 4) the low *output* range and 5) the high *output* range. 
+
+To get an idea how map() works and to get a glimpse of how it is flexible, try changing the line like so:
+
+```cpp
+ledval = map(potval, 1023, 0, 0, maxbrightness);
+```
+
+Upload the sketch again and adjust the potentiometer - now the fade is reversed.
+
+Moving on, notice that the new resulting variable "ledval" is used in the neopixel commands to change the brightness of the LEDs in real time. Take a moment to read over the sketch and take in these new commands.
+
+---
+
+### Experiments:
+
+Try out these ideas to demonstrate that you understand how to connect hardware and write basic programs for it, are you ready for a challenge?! 
+
+* Add a second button to the breadboard, pressing the second button activates a *different* Neopixel sequence.
+* Use the potentiometer to change the speed of a Neopixel sequence
+* Use the potentiometer and button together: Use the potentiometer to set the brightness of the Neopixels, but only update the brightness when the button is pressed
+* Use three potentiometers to set the red, green and blue brightness of the Neopixels
 
 ---
 
