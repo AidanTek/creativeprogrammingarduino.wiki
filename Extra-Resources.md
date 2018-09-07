@@ -1,0 +1,1 @@
+[Adafruit Recommendations on Powering Neopixels](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels)
