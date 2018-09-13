@@ -165,7 +165,7 @@ void loop() {
       // pixels.show() and delay are only used once per iteration of the outer loop
   
   for(int i = 0; i < numleds; i++) { // This is the outer loop
-    for(int n = 0; n < 8; n++) { // This is an inner loop
+    for(int n = 0; n < numleds; n++) { // This is an inner loop
       pixels.setPixelColor(n, pixels.Color(0,0,0)); // This command presets one LED at a time
     }
     pixels.setPixelColor(i, pixels.Color(100,100,100)); // Now turn the next LED on
@@ -222,7 +222,7 @@ void loop() {
   // Fade all LEDs in, then fade all LEDs out.
 
   for(int i = 0; i < 100; i++) { // This is the outer loop
-    for(int x = 0; x < 8; x++) { // This is the inner loop
+    for(int x = 0; x < numleds; x++) { // This is the inner loop
       pixels.setPixelColor(x, pixels.Color(i,i,i)); // Preset each LED with current fade brightness
     }
     pixels.show(); // This sends the updated pixel color to all preset LEDs
@@ -230,7 +230,7 @@ void loop() {
   }
   
   for(int i = 100; i > 0; i--) {
-    for(int x = 0; x < 8; x++) { 
+    for(int x = 0; x < numleds; x++) { 
       pixels.setPixelColor(x, pixels.Color(i,i,i)); 
     }
     pixels.show();
