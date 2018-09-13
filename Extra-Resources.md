@@ -9,5 +9,7 @@
 ## Inspirational Links:
 
 [Neopixel Playground](https://www.youtube.com/watch?v=POV-qvEx1ws)
+
 [Neopixel ESP32 IoT](https://www.youtube.com/watch?v=nGgnCwmgHzc)
+
 [RGB LED Animated Pixel Box](https://www.youtube.com/watch?v=nJK4LlOwVds)
