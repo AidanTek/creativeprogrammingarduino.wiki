@@ -83,7 +83,7 @@ void loop() {
 
   ledval = map(event.temperature, 0.0, 35.0, 0, maxbrightness);
 
-  for(int i = 0; i < 8; i++) {
+  for(int i = 0; i < numleds; i++) {
     pixels.setPixelColor(i, pixels.Color(ledval,0,0)); // preset all LEDs
   }
   pixels.show(); // update all LEDs
