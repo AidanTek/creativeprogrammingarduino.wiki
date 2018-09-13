@@ -139,7 +139,7 @@ void loop() {
 
   if(buttonval == 0) { // Remember that 0 is a registered press not 1!
     for(int i = 0; i < 100; i++) { // This is the outer loop
-      for(int x = 0; x < 8; x++) { // This is the inner loop
+      for(int x = 0; x < numleds; x++) { // This is the inner loop
         pixels.setPixelColor(x, pixels.Color(i,i,i)); // Preset each LED with current fade brightness
       }
       pixels.show(); // This sends the updated pixel color to all preset LEDs
@@ -147,7 +147,7 @@ void loop() {
     }
   
     for(int i = 100; i > 0; i--) {
-      for(int x = 0; x < 8; x++) { 
+      for(int x = 0; x < numleds; x++) { 
         pixels.setPixelColor(x, pixels.Color(i,i,i)); 
       }
       pixels.show();
@@ -290,7 +290,7 @@ void loop() {
     // map() arguments work like this: map(variable, in low, in high, out low, out high)
   ledval = map(potval, 0, 1023, 0, maxbrightness);
 
-  for(int i = 0; i < 8; i++) {
+  for(int i = 0; i < numleds; i++) {
     pixels.setPixelColor(i, pixels.Color(ledval,ledval,ledval)); // preset all LEDs
   }
   pixels.show(); // update all LEDs
