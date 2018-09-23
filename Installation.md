@@ -9,16 +9,16 @@ Before proceeding, you will need to install the following items on your computer
 
 *The Arduino IDE will look something like this*
 
-* With the IDE open we need to install some additional libraries (these are chunks of code written by someone to simplify a task, greatly reducing the amount of code you need to write!) Navigate to the **Sketch** drop down menu and then to **Include Library** and choose **Manage Libraries...** at the top of this list. A new window will pop up, search and install the following libraries from the list:
+* With the IDE open we need to install some additional libraries (libraries are just blocks of code written by someone to simplify a task, greatly reducing the amount of code you actually need to write!) Navigate to the **Sketch** drop down menu and then to **Include Library** and choose **Manage Libraries...** at the top of this list. A new window will pop up, search and install the following libraries from the list:
 	* Adafruit Neopixel
-	* Adafruit Unified Sensor
-	* DHT11 Sensor Library (by Adafruit)
+	* Adafruit Unified Sensor *(this is optional - only install if you want to use the DHT11)*
+	* DHT11 Sensor Library (by Adafruit) *(this is optional - only install if you want to use the DHT11)*
 
 ![library_manager](https://electricnoodlebox.files.wordpress.com/2018/08/librarymanager.png)
 
 *The library manager window looks like this, click on a library to reveal the install button*
 
-* Once you have installed the libraries, close the popup window and close all open Arduino windows for now.
+* Once you have installed the libraries, close the pop-up window and close any open Arduino windows for now.
 
 You can [download the repository](https://github.com/AidanTek/creativeprogrammingarduino/archive/master.zip) to get all the example sketches.
 	
