@@ -3,7 +3,7 @@
 Before proceeding, you will need to install the following items on your computer:
 
 * The Arduino IDE - please follow the instructions for your operating system by following [this link](https://www.arduino.cc/en/Main/Software)
-	* Once you have the IDE installed, open it for the first time as this will initialise project and library directories on your harddrive. These will probably appear in your home Documents directory.
+* Once you have the IDE installed, open it for the first time as this will initialise project and library directories on your harddrive. These will probably appear in your home Documents directory.
 
 ![ArduinoIDE](https://electricnoodlebox.files.wordpress.com/2018/08/arduinoide.png)
 
