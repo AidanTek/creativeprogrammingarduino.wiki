@@ -18,7 +18,7 @@ Now we will load an example program on to the Arduino
 
 ![blink](https://electricnoodlebox.files.wordpress.com/2018/08/blink1.png)
 
-* Let's go ahead an load the sketch onto the Arduino Uno, do this by clicking the big arrow button at the top left of the window ![uploadarrow](https://electricnoodlebox.files.wordpress.com/2018/08/uploadarrow.png)
+* Let's go ahead and load the sketch onto the Arduino Uno, do this by clicking the big arrow button at the top left of the window ![uploadarrow](https://electricnoodlebox.files.wordpress.com/2018/08/uploadarrow.png)
 * You should see a brief progress bar in the IDE and some LED activity on the Arduino Uno as the sketch uploads
 * Once the upload is complete, take a look at the Arduino - there is a built in LED that you can program which is connected to digital pin 13, this should now be blinking on and off at a regular interval. Success!
 
@@ -28,7 +28,7 @@ Now it is time to get your hands dirty with your first bit of hacking!
 
 The Blink sketch is a typical Arduino program. It has two main sections named "void setup()" and "void loop()" - every Arduino sketch needs to have these sections in order to work at all. 
 
-* **setup()** is a section of code that will run once when the Arduino is powered on or reset, it is typically used to set up hardware or initialise things. 
+* **setup()** is a section of code that will run once when the Arduino is powered on or reset, it is typically used to initialise things in your program and the hardware. 
 * **loop()** is the main program. As the name suggests, this section of code will loop forever until the Arduino is powered off or reset. 
 
 Let's just concentrate on loop() for now - 
@@ -46,7 +46,7 @@ There are two commands in loop() - **digitalWrite()** and **delay()**.
 * digitalWrite() is used to tell any of Arduino's 13 digital pins to be either "on" or "off" - in terms of voltage this is "HIGH" or "LOW". As the comments highlight in the sketch, digitalWrite(LED_BUILTIN, HIGH); tells Arduino to turn the LED on by making the pin it is connected to go to a high voltage, and off by setting it to low voltage.
 * delay() is a command that is used to tell Arduino to pause everything for a set amount of time in milliseconds (there are 1000ms in one second) - without using delay() the Arduino will carry out commands as fast as it possibly can, but delay() also prevents the Arduino from doing anything else while it is paused.
 
-Try changing the numbers in delay() now to change the interval the light is turned on and off - once you have made the changes upload the sketch ![uploadarrow](https://electricnoodlebox.files.wordpress.com/2018/08/uploadarrow.png) and observe the changes on the hardware.
+Try changing the numbers in delay() now to change the interval the light is turned on and off - once you have made the changes upload the sketch ![uploadarrow](https://electricnoodlebox.files.wordpress.com/2018/08/uploadarrow.png) and have a look at how the Arduino behaves.
 
 
 Now try to add some more steps to the code so the LED behaviour is more complicated, you can do this by simply copying and pasting some extra lines of digitalWrite() and delay() like so:
