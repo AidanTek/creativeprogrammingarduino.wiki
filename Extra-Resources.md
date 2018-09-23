@@ -6,6 +6,8 @@
 
 [Adafruit Recommendations on Powering Neopixels](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels)
 
+[Adafruit further discussion on saving power](https://learn.adafruit.com/sipping-power-with-neopixels/insights)
+
 ## Inspirational Links:
 
 [Neopixel Playground](https://www.youtube.com/watch?v=POV-qvEx1ws)
