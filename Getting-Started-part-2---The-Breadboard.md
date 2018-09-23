@@ -27,7 +27,7 @@ The diagram below shows how you can connect the Arduino to the breadboard to sha
 
 Let's make a very simple circuit - add an external LED to the Arduino. We will connect it to Digital Pin 13, which is the same pin used for the internal LED. Any sketches you made in the previous section will work the same, but will light up the external LED.
 
-The LED has two legs, the longer leg is called the anode and the other is the cathode. The basic operation can be described like this: when the anode is *more positive* in voltage than the cathode, the LED will light up. We also need a resistor for this circuit, a 470ohm will be perfect - but a near value will be fine.
+The LED has two legs, the longer leg is called the anode and the shorter is the cathode. The basic operation can be described like this: when the anode is *more positive* in voltage than the cathode, the LED will light up. We also need a resistor for this circuit, a 470ohm will be perfect - but a near value will be fine.
 
 * Plug the LED into the breadboard so the legs cross two columns, remember which side is the anode and which is the cathode. 
 * Connect a wire from Digital Pin 13 to the column that connects the anode of the LED. This is the same as directly connecting the anode to Digital Pin 13.
@@ -47,6 +47,119 @@ Try connecting a new LED to Digital Pin 12 by following the diagram below:
 
 ![Twoleds](https://electricnoodlebox.files.wordpress.com/2018/09/arduinotwoled.jpg)
 
+Try this basic program to light them up in a sequence, notice we need to have a separate variable for the second LED, and we also need to tell Arduino that Digital Pin 12 will behave as an output by announcing this with pinMode() in void setup():
+
+```cpp
+/* Blink for two LEDs example
+ *  
+ *  Connect two external LEDs to the Arduino Uno. One LED is connected
+ *  by anode (long leg) to Digital Pin 12, and the other to Digital Pin 13.
+ *  A resistor should be used to connect the cathode (short leg) of each
+ *  LED to GND.
+ *  
+ *  Example by Aidan Taylor. 2018. Cardiff Metropolitan University
+ *  Released under a GPLv3 license
+ */
+
+// We can refer to each digital pin with a sensible name:
+const byte led1pin = 13;
+const byte led2pin = 12;
+
+// Some variables for the loop:
+int ontime = 200;
+int offtime = 500;
+
+void setup() {
+  // Tell Arduino the digital pins are outputs:
+  pinMode(led1pin, OUTPUT);
+  pinMode(led2pin, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(led1pin, HIGH); // Turn on LED 1
+  delay(ontime); // wait a set time in ms
+
+  digitalWrite(led1pin, LOW); // Turn off LED 1
+  delay(offtime); // wait a set time in ms
+  
+  digitalWrite(led2pin, HIGH); // Turn on LED 2
+  delay(ontime); // wait a set time in ms
+
+  digitalWrite(led2pin, LOW); // Turn off LED 2
+  delay(offtime); // wait a set time in ms
+
+  digitalWrite(led1pin, HIGH); // Turn on LED 1
+  digitalWrite(led2pin, HIGH); // Turn on LED 2
+  delay(ontime); // wait a set time in ms
+
+  digitalWrite(led1pin, LOW); // Turn off LED 1
+  digitalWrite(led2pin, LOW); // Turn off LED 2
+  delay(offtime); // wait a set time in ms
+}
+```
+
+Upload the code to the Arduino to see the results. Try making your own sequence. You could also try adding a third LED.
+
+Below is another program which is designed to blink two LEDs, but there are some errors. See if you can fix the errors to make the program function:
+
+```cpp
+/* Blink for two LEDs example
+ *  
+ *  Connect two external LEDs to the Arduino Uno. One LED is connected
+ *  by anode (long leg) to Digital Pin 12, and the other to Digital Pin 13.
+ *  A resistor should be used to connect the cathode (short leg) of each
+ *  LED to GND.
+ *  
+ *  Example by Aidan Taylor. 2018. Cardiff Metropolitan University
+ *  Released under a GPLv3 license
+ */
+
+// We can refer to each digital pin with a sensible name:
+const byte led1pin = 13
+const byte led2pin = 12
+
+// Some variables for the loop:
+int ontime = 200;
+int offtime = 500;
+
+void setup() {
+  // Tell Arduino the digital pins are outputs:
+  pinMode(led1pin, OUTPUT);
+  pinMode(ledpin, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(led1pin, HIGH); 
+  delay(ontime);
+
+  digitalWrite(led1pin, LOW); 
+  delay(offtime); 
+  
+  digitalWrite(led2pin, HIGH); 
+  delay(ontime); 
+
+  digitalWrite(led2pin, LOW);
+  delay(offtime) 
+
+  digitalWrite(led1pin, HIGH); 
+  delay(ontime); 
+  digitalWrite(led1pin, LOW); 
+  delay(ontime); 
+  digitalWrite(ledpin, HIGH);
+  delay(ontime);
+  digitalWrite(led1pin, LOW); 
+  delay(ontime); 
+
+  digitalWrite(led2pin, HIGH); 
+  delay(ontime); 
+  digitalWrite(led2pin, LOW); 
+  delay(ontime); 
+  dgitalWrite(led2pin, HIGH);
+  delay(ontime);
+  digitalWrite(led2pin, LOW); 
+  delay(ontime); 
+}
+```
 
 
 
