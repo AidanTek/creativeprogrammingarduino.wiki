@@ -98,9 +98,13 @@ void loop() {
 }
 ```
 
-Upload the code to the Arduino to see the results. Try making your own sequence. You could also try adding a third LED.
+Upload the code to the Arduino to see the results.
 
-Below is another program which is designed to blink two LEDs, but there are some errors. See if you can fix the errors to make the program function:
+## Things to try:
+
+* Try making your own sequence of blinks with different timed delays
+* Try adding a third LED and add this to your sketch
+* Below is another sketch for two LEDs, but it has a number of errors. Try fixing the errors to make the program run:
 
 ```cpp
 /* Blink for two LEDs example
